@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Política de Privacidade do SubTrack</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #faf9fd; --text: #262332; --accent: #5735a0; --muted: #60596e; --box: #eee8fa; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #191622; --text: #f2eff8; --accent: #cbb5ff; --muted: #c2bcd0; --box: #302841; }
+    }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.65 system-ui, sans-serif; }
+    main { max-width: 44rem; margin: auto; padding: clamp(1.25rem, 5vw, 4rem) 1.25rem 4rem; }
+    h1, h2, h3 { line-height: 1.22; text-wrap: balance; }
+    h1 { font-size: clamp(2rem, 6vw, 2.9rem); letter-spacing: -.035em; margin: .6rem 0; }
+    h2 { margin: 2.4rem 0 .8rem; font-size: 1.45rem; }
+    h3 { margin: 1.5rem 0 .4rem; font-size: 1.12rem; }
+    p { margin: .6rem 0 1rem; }
+    small { color: var(--muted); }
+    a { color: var(--accent); text-underline-offset: .18em; overflow-wrap: anywhere; }
+    .intro { background: var(--box); border-radius: .8rem; padding: 1.2rem; margin: 1.6rem 0; }
+    li { margin: .65rem 0; }
+    ul { padding-left: 1.35rem; }
+    footer { border-top: 1px solid var(--muted); margin-top: 2rem; padding-top: .6rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Política de Privacidade do SubTrack</h1>
+    <small>Última atualização em <time datetime="2026-12-11">11 de dezembro de 2026</time></small>
+    <p class="intro">Você pode acompanhar suas assinaturas sem criar uma conta e sem conexão com a internet. O SubTrack guarda seus registros no aparelho. Quando há conexão, o aplicativo pode buscar ícones e enviar diagnósticos de falhas. <a href="#contato">Fale com o responsável pela privacidade</a>.</p>
+  </header>
+
+  <h2>O que fica no seu aparelho?</h2>
+  <p>O SubTrack registra os serviços de streaming que você seleciona, os valores mensais, a moeda, as datas de início e término e o histórico de preços, pausas e reativações. O aplicativo usa essas informações para organizar suas assinaturas, calcular o custo mensal e estimar os gastos com renovações.</p>
+  <p>Esses cálculos acontecem no próprio aparelho. O SubTrack não exige senhas dos serviços de streaming, dados bancários ou números de cartão. Também não processa pagamentos nem sincroniza sua lista de assinaturas com um servidor do desenvolvedor.</p>
+
+  <h2>Quais dados podem sair do aparelho?</h2>
+  <h3>Diagnóstico de falhas</h3>
+  <p>O SubTrack usa o Firebase Crashlytics, do Google, para identificar erros, medir quantas instalações foram afetadas e melhorar a estabilidade do aplicativo. O Firebase pode coletar automaticamente identificadores de instalação e sessão, informações sobre sessões de uso, modelo do aparelho, versões do sistema e do aplicativo, estado do app no momento da falha, mensagens de erro e registros técnicos da execução do código.</p>
+  <p>O aplicativo não adiciona sua lista de assinaturas ou seus gastos aos relatórios. Uma mensagem de erro pode, no entanto, conter informações relacionadas à operação que falhou. Diagnósticos gerados sem conexão podem ser enviados quando a internet voltar.</p>
+  <p>Segundo a <a href="https://firebase.google.com/support/privacy?hl=pt-br">documentação de privacidade do Firebase</a>, o Crashlytics mantém os registros técnicos das falhas e os identificadores associados por 90 dias antes de iniciar a exclusão dos sistemas ativos e das cópias de segurança.</p>
+
+  <h3>Ícones dos serviços de streaming</h3>
+  <p>Para exibir alguns ícones, o SubTrack solicita imagens ao servidor da JustWatch por HTTPS. O servidor recebe o endereço IP da conexão e o endereço da imagem solicitada, que pode indicar qual serviço está sendo exibido. Isso também ocorre ao navegar pelo catálogo, mesmo que você não assine o serviço. O pedido da imagem não inclui valores ou datas das suas assinaturas.</p>
+  <p>Se a imagem não estiver disponível, o aplicativo exibe as iniciais do serviço. Consulte a <a href="https://support.justwatch.com/article/privacy-policy">política de privacidade da JustWatch</a> para saber como ela trata os dados das solicitações.</p>
+  <p>O Google e a JustWatch podem processar dados fora do Brasil. O SubTrack não vende seus dados nem os utiliza para personalizar anúncios.</p>
+
+  <h2>Como funcionam os backups?</h2>
+  <p>Em <strong>Configurações → Exportar backup JSON</strong>, você escolhe onde salvar uma cópia das assinaturas, do histórico e da moeda. Se você usou uma versão antiga, a cópia também pode conter registros arquivados durante a atualização, inclusive itens que haviam sido marcados como excluídos.</p>
+  <p><strong>O arquivo exportado não é criptografado pelo SubTrack.</strong> Quem tiver acesso a ele poderá ler seu conteúdo. Guarde-o em um local privado. Se escolher um serviço de nuvem, esse provedor receberá o arquivo e aplicará suas próprias regras de segurança e retenção.</p>
+  <p>Ao usar <strong>Restaurar backup</strong>, você escolhe o arquivo que o SubTrack vai ler. Após a sua confirmação, os dados importados substituem os registros locais. O Android também pode incluir os dados do aplicativo em backups automáticos ou transferências entre aparelhos, conforme as configurações do dispositivo.</p>
+
+  <h2>Por quanto tempo os dados ficam salvos?</h2>
+  <p>O SubTrack mantém os registros no espaço privado do aplicativo até que você os exclua ou substitua. Suspender ou encerrar uma assinatura preserva o histórico para os relatórios.</p>
+  <ul>
+    <li>Para apagar uma assinatura e seu histórico vinculado, abra a assinatura, toque em <strong>Remover</strong> e confirme.</li>
+    <li>Para apagar todos os dados locais, inclusive arquivos antigos sem vínculo com uma assinatura, limpe o armazenamento do SubTrack nos ajustes do Android ou desinstale o aplicativo.</li>
+    <li>Para apagar cópias exportadas, exclua os arquivos nos locais em que foram salvos. Gerencie os backups automáticos nas configurações do aparelho ou da conta usada para o backup.</li>
+  </ul>
+  <p>Apagar os dados locais não remove cópias externas nem relatórios de falhas já enviados. Restaurar uma cópia antiga pode trazer de volta registros excluídos.</p>
+
+  <h2>Seus direitos</h2>
+  <p>Você pode consultar, corrigir, exportar e excluir registros diretamente no aplicativo. O desenvolvedor não tem acesso remoto ao banco de dados do seu aparelho.</p>
+  <p>Nos termos da Lei Geral de Proteção de Dados Pessoais (LGPD), você também pode solicitar, conforme o caso, a confirmação do tratamento, acesso, correção, informações sobre compartilhamento, portabilidade, anonimização, bloqueio ou eliminação de dados e a revogação de eventual consentimento. Você pode consultar seus direitos e os canais de atendimento da <a href="https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados/direito-dos-titulares">Agência Nacional de Proteção de Dados (ANPD)</a>.</p>
+
+  <h2 id="contato">Quem responde pela privacidade?</h2>
+  <p><strong>Luis Fernando Hachich</strong> é o desenvolvedor do SubTrack e o responsável pelas questões de privacidade do aplicativo.</p>
+  <p>Para tirar dúvidas ou exercer seus direitos, escreva para <a href="mailto:luishachich@gmail.com">luishachich@gmail.com</a>. Descreva seu pedido sem enviar senhas, dados bancários ou uma cópia completa do seu backup.</p>
+
+  <footer>
+    <p>Quando esta política mudar, a nova versão será publicada nesta página com a data de atualização.</p>
+  </footer>
+</main>
+</body>
+</html>
